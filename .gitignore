@@ -1,0 +1,26 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/
+mongodb/data/
+hbase/data/
+*.log
+ile, or operable program. Check the spelling of the name, or if a path was included, verify that the 
+path is correct and try again.
+At line:2 char:1
++ sessions_1.json
++ ~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (sessions_1.json:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+sessions_2.json : The term 'sessions_2.json' is not recognized as the name of a cmdlet, function, script 
+file, or operable program. Check the spelling of the name, or if a path was included, verify that the 
+path is correct and try again.
+At line:3 char:1
++ sessions_2.json
++ ~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (sessions_2.json:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+(venv) PS C:\AUCA_Final_Project> 
